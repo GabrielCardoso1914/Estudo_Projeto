@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>ERP Sim - Estoque</title>
+  <link rel="stylesheet" href="estoque.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div>
+      <h1>ERP Sim.</h1>
+      <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="financeiro.html">Financeiro</a></li>
+        <li><a href="estoque.html" class="active">Estoque</a></li>
+      </ul>
+    </div>
+    <div style="text-align:center;">
+      <p>Usuário Mock</p>
+    </div>
+  </aside>
+
+  <main class="main">
+    <h2>Módulo de Estoque</h2>
+
+    <div class="card" style="margin-bottom: 20px;">
+      <h3>Novo Produto</h3>
+      <form>
+        <input type="text" placeholder="Nome do Produto">
+        <input type="number" placeholder="Estoque (unidades)">
+        <input type="number" placeholder="Preço Venda (R$)">
+        <button>Adicionar</button>
+      </form>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>Produto</th><th>Estoque</th><th>Preço</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Monitor Ultra HD 27"</td><td>12</td><td>R$ 1.899,99</td></tr>
+        <tr><td>Teclado Mecânico X-Pro</td><td>45</td><td>R$ 350,00</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>ERP Sim - Financeiro</title>
+  <link rel="stylesheet" href="financeiro.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div>
+      <h1>ERP Sim.</h1>
+      <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="financeiro.html" class="active">Financeiro</a></li>
+        <li><a href="estoque.html">Estoque</a></li>
+      </ul>
+    </div>
+    <div style="text-align:center;">
+      <p>Usuário Mock</p>
+    </div>
+  </aside>
+
+  <main class="main">
+    <h2>Módulo Financeiro</h2>
+
+    <div class="card" style="margin-bottom: 20px;">
+      <h3>Nova Transação</h3>
+      <form>
+        <input type="text" placeholder="Descrição da transação">
+        <input type="number" placeholder="Valor (R$)">
+        <select>
+          <option>Receita</option>
+          <option>Despesa</option>
+        </select>
+        <button>Adicionar</button>
+      </form>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>Data</th><th>Descrição</th><th>Tipo</th><th>Valor</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>05/10/2025</td><td>Venda de Monitores</td><td>Receita</td><td class="text-green">R$ 5.699,97</td></tr>
+        <tr><td>05/10/2025</td><td>Pagamento Aluguel Escritório</td><td>Despesa</td><td class="text-red">R$ 3.500,00</td></tr>
+        <tr><td>05/10/2025</td><td>Serviços Marketing Digital</td><td>Despesa</td><td class="text-red">R$ 1.200,00</td></tr>
+        <tr><td>05/10/2025</td><td>Venda Teclados</td><td>Receita</td><td class="text-green">R$ 3.500,00</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
